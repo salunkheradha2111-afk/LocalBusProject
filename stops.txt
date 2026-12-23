@@ -1,0 +1,243 @@
+stop_id,stop_name,stop_lat,stop_lon
+belgaum-AEzFDEUQ,College Road,15.863091,74.5076
+belgaum-BBDpOETi,Gandhi Nagara,15.861665,74.530971
+belgaum-BDTkkpcj,Siddheshwar Colony,15.900852,74.557044
+belgaum-BRKGzrsS,Postal Colony,15.82347,74.483396
+belgaum-BfURsNVf,GPC Stop No 1,15.828765,74.483858
+belgaum-BiHtECgM,Mahaveer Nagar,15.81045,74.484986
+belgaum-BrugpsMa,Ramteerth Nagar,15.882719,74.544285
+belgaum-CIrGdFtr,Yamanapur,15.909518,74.523684
+belgaum-CYBnAgQA,Vadagav,15.829137,74.521326
+belgaum-CYqPYzCQ,Azam Nagar 1 Stop,15.882746,74.511962
+belgaum-CgYrXDei,Vaibhav Nagar Cross,15.897025,74.523655
+belgaum-Cixjzsoy,Infantom Pre School,15.889402,74.547316
+belgaum-CpPZnKcA,Khadarawadi Bus Stop No 2,15.810317,74.476443
+belgaum-DImRQNxJ,Podar School,15.858551,74.542979
+belgaum-DMtjccfx,J P Foundry,15.829233,74.486544
+belgaum-DqJXBHOT,Shahu Nagar Main Stop,15.891954,74.511318
+belgaum-DyVBcGhS,B K Kangrali 2 Stop,15.90715,74.517212
+belgaum-EBTVryhd,Nath Pai Circle,15.839655,74.51669
+belgaum-EKQSGAJK,B K Kangrali 3 Stop,15.906678,74.515119
+belgaum-EbRECqkV,Fruit Market,15.865954,74.527975
+belgaum-EqyRHnrY,Dairy,15.877818,74.536708
+belgaum-EwkLmERV,Ashok Nagar,15.876629,74.525806
+belgaum-FFVqnMMf,Sidnal Stop,15.875353,74.533192
+belgaum-FWBVoSGn,Rani Channamma Circle Or Rex,15.866789,74.509875
+belgaum-FXKGTxqv,RTO,15.865835,74.520324
+belgaum-FadWJYvU,Khadarawadi Bus Stop No 2,15.810345,74.476456
+belgaum-FiPvBAKw,Kumaraswami Layout,15.884593,74.492405
+belgaum-FyovBHMX,T B Ward,15.87429,74.512406
+belgaum-FzCpOFxF,Udaya School,15.888733,74.54534
+belgaum-GKbAPdbJ,Yellur Cross,15.83206,74.519912
+belgaum-GLnVvBim,Bharatesh College,15.855894,74.520055
+belgaum-GjlCPFpl,Udyambag,15.815901,74.491253
+belgaum-GmLKrHDm,Khadarwadi Cross,15.810745,74.488487
+belgaum-HRfBCcpp,Shiva Mandir,15.887984,74.511753
+belgaum-HSvehaWD,Bharat Nagar,15.836236,74.518976
+belgaum-IvQVLZWf,Chandramouli Colony,15.873379,74.534828
+belgaum-JwHKXlxR,Chandramouli Colony,15.873491,74.535167
+belgaum-KKohBqkW,KEB 2,15.896084,74.548591
+belgaum-KNjkLySy,Khadarawadi,15.81016,74.473364
+belgaum-KWDFRVAf,Indal Factory,15.90311,74.523762
+belgaum-KoHXUcjW,Police Colony Or KEB,15.887192,74.485631
+belgaum-LFXaWaZN,KSCA Cricket Stadium,15.884745,74.546627
+belgaum-LGNWIoPT,Rukmini Nagar Or Dairy,15.876649,74.53842
+belgaum-LNqyWtMN,Postal Colony,15.823447,74.483432
+belgaum-LbzQMixj,Ganapathi Tempal,15.851957,74.569337
+belgaum-LenSzwoh,Supriya Hotel,15.870621,74.53059
+belgaum-LoOHfrhw,Hunase Mara Stop,15.889432,74.552309
+belgaum-LzhqEnyS,Tilakwadi Gate No 3,15.827911,74.499508
+belgaum-MHgahAcH,B K Kangrali 1 Stop,15.907406,74.518301
+belgaum-MbOXDTne,Anand Wadi,15.840209,74.514117
+belgaum-MbreUawY,Mahantesh Nagar,15.87336,74.529258
+belgaum-MdnviMss,Shivalaya,15.886132,74.541642
+belgaum-MqftjDPx,Podar School,15.85852,74.543047
+belgaum-MxCudLeU,Infantom Pre School,15.889428,74.547287
+belgaum-NBezNxEJ,Ramteerth Nagar 1,15.885023,74.538807
+belgaum-NhHdbWOH,Ganapathi Tempal,15.851993,74.569328
+belgaum-NqTKMiPt,Shree Nagar Garden,15.879075,74.525818
+belgaum-NqaJWdQL,Fruit Market,15.866379,74.528235
+belgaum-OHMAzpYO,Kudchi Bus Stop No 2,15.857451,74.563617
+belgaum-OPdbdQOZ,HP Bus Stop,15.826962,74.496751
+belgaum-OSonzYIV,Old Naka,15.837299,74.52823
+belgaum-OXRDEAyL,Kudchi Bus Stop No 1,15.857527,74.56074
+belgaum-OjekiVvP,Upparagalli,15.841589,74.524405
+belgaum-OrWnkesy,Yamanapur,15.909562,74.523798
+belgaum-OrlrVaMG,Surabhi Hotel,15.879309,74.54067
+belgaum-Ouxadhky,Court Stop,15.867136,74.513302
+belgaum-OxbCGXXE,Civil Hospital,15.870519,74.511899
+belgaum-POGmzzIn,2nd Stop,15.851095,74.570896
+belgaum-POHDkkim,Sadashiv Nagar,15.876258,74.512285
+belgaum-PRehYZns,Mazgaon Cross,15.813714,74.490289
+belgaum-PYfvAuBQ,Parvathi Nagar,15.82493,74.485656
+belgaum-PeiIleFJ,Sadashiv Nagar,15.87632,74.512398
+belgaum-PgZokGCe,Tilakwadi Gate No 3,15.827913,74.499637
+belgaum-QBCoOdlD,Aralikatti,15.845703,74.521896
+belgaum-QKbPEtro,3rd Stop,15.850263,74.572008
+belgaum-QSvZtaOL,B K Kangrali 2 Stop,15.907183,74.517198
+belgaum-QUxLBEaj,Azam Nagar Last Stop,15.885405,74.511912
+belgaum-QVaYXsQc,B K Kangrali Main Stop,15.905428,74.511689
+belgaum-QZlIkKlj,T B ward,15.874317,74.512578
+belgaum-QmFwOJPY,Mahaveer Nagar,15.810155,74.493838
+belgaum-QvdcskXn,Railway station,15.848655,74.507033
+belgaum-QxvswBEh,Devraj Urs Colony,15.846863,74.571232
+belgaum-RpzowEGE,Aralikatti,15.845509,74.52176
+belgaum-RqyUpBmp,Rani Chennamma Circle,15.867614,74.511683
+belgaum-RuNXvMWg,Ashok Nagar 1,15.874071,74.52734
+belgaum-SBfoPmbC,Yellur Cross,15.832021,74.519867
+belgaum-SFrCOYXi,RTO,15.865747,74.520306
+belgaum-SPZGHrYL,SC Motors,15.857527,74.534166
+belgaum-SgZlEAiO,T B Ward,15.874274,74.512468
+belgaum-SmGyByNO,Shiva Mandir,15.888002,74.511844
+belgaum-SwJVhTgW,Kotekere Killa,15.863153,74.524999
+belgaum-TQFfJekb,KLE Hospital,15.886524,74.520652
+belgaum-TQREJCmA,Basavanna Temple,15.856445,74.564085
+belgaum-TTGmwYIs,Mahanthesh Nagar Cross,15.870383,74.530605
+belgaum-TVESkCtw,B K Kangrali Main Stop,15.905383,74.511657
+belgaum-TcqCthlX,JNMC,15.882442,74.517847
+belgaum-ThxpXnch,SC Motors,15.857752,74.534459
+belgaum-TnRqIPdi,2nd Stop,15.851034,74.570907
+belgaum-TpQKRRFC,RC Nagar,15.826687,74.495308
+belgaum-UDBsYdVR,Court Stop,15.867259,74.513308
+belgaum-UJEChCLx,RCN 1st Stage,15.826216,74.492341
+belgaum-UUWgxflZ,Mahantesh Nagar,15.873396,74.529242
+belgaum-UgjPceoG,Bellary Nala,15.858124,74.551853
+belgaum-VOsMUXgi,Ramdev,15.879577,74.516
+belgaum-VQRolCcF,Hunase Mara Stop,15.889363,74.552204
+belgaum-VduvhaWx,Ramteerth Nagar 2,15.884688,74.539961
+belgaum-VeXifUMH,Nehru Nagar,15.879903,74.512365
+belgaum-VwcWiIoE,Kanbargi,15.891619,74.55615
+belgaum-VxFHdRyj,Muttyanahatti,15.925567,74.526935
+belgaum-VzTQfTIS,Ramteerth Nagar 2,15.884706,74.540003
+belgaum-WIBhwcMw,P and T Quarters,15.874803,74.531932
+belgaum-WcRHRoTy,Jaitanmal,15.823834,74.480609
+belgaum-XEbqGOtG,3rd Stop,15.849618,74.571762
+belgaum-XGqdUIpO,Upparagalli,15.841355,74.524682
+belgaum-XekwSnDW,Arun Talkies,15.842722,74.503777
+belgaum-XpMbYEmM,Majagaon,15.807243,74.496396
+belgaum-XpRqofyk,Ganesh Circle,15.889509,74.549036
+belgaum-XwCjhnFA,Dairy,15.877822,74.536752
+belgaum-XzdsqXjI,Cancer Hospital,15.872934,74.528063
+belgaum-YRwTautc,KSCA Cricket Stadium,15.884644,74.546577
+belgaum-YTPMLXSp,Alarwad Cross,15.831514,74.548047
+belgaum-YWqdwWuJ,Manick Bag,15.851109,74.521137
+belgaum-YjJGJagv,KLE hospital,15.886759,74.520715
+belgaum-YlwxvTAD,Udyambag,15.815979,74.491435
+belgaum-YxCvqQYB,BHS Lakeview Hospital Or Azad Nagar,15.863838,74.526735
+belgaum-ZFFykJiG,Azam Nagar 1 Stop,15.882765,74.512087
+belgaum-ZLlyyLvg,Ramteerth Nagar 1,15.885001,74.538778
+belgaum-ZMZsZCXe,Kanakadas Circle,15.869685,74.529276
+belgaum-aCveurED,Sahyadri Nagar 2 Stop,15.881938,74.482852
+belgaum-aNTNPIoT,Ganesh Circle,15.889482,74.549048
+belgaum-aiaWewUH,Ramdev,15.879666,74.516184
+belgaum-aoBOqgBb,Chennamma Nagar 2nd Stage,15.828158,74.487962
+belgaum-aqcRwvrI,Datta Mandir,15.880756,74.53839
+belgaum-bNLVMdkW,Railway 1st Gate,15.837151,74.501324
+belgaum-cExySrPP,Surabhi Hotel,15.879627,74.540992
+belgaum-cmNjlUGw,Railway 2nd Gate,15.832441,74.50035
+belgaum-dHtJuazv,Bharat Nagar,15.836787,74.518756
+belgaum-dcVhoWMV,Ramteerth Nagar Last Stop,15.898864,74.547774
+belgaum-dizWZmIf,Sonar Galli,15.833968,74.519821
+belgaum-djdusZhs,KEB 2,15.896128,74.548689
+belgaum-eCtxwbfO,Siddheshwar Colony,15.900818,74.557075
+belgaum-eGPvWFZF,Alarwad Cross,15.831735,74.547847
+belgaum-efItrXFC,Vantamuri,15.882249,74.533609
+belgaum-effEJOdL,KHB,15.895776,74.556395
+belgaum-eiedONeN,Datta Mandir,15.880785,74.538268
+belgaum-etBKgTWm,Bemco,15.818159,74.492574
+belgaum-fTIpuYmq,Anand Wadi,15.840059,74.51456
+belgaum-faAMMtvD,DSC,15.858817,74.507281
+belgaum-flKbCCqU,Sidnal Stop,15.875422,74.533117
+belgaum-gdCdQkse,Double Road,15.887305,74.549528
+belgaum-guGYGpVj,Mahanthesh Nagar Cross,15.870409,74.530394
+belgaum-gvzVVqfe,BHS Lakeview Hospital Or Azad Nagar,15.86373,74.526809
+belgaum-hNnuffbB,Shahu Nagar,15.889944,74.511483
+belgaum-hYDJjRnx,Basavanna Temple,15.856343,74.564041
+belgaum-iAUpfcrd,Bellary Nala,15.858145,74.552142
+belgaum-iVSurYYV,Kudchi Bus Stop No 1,15.85749,74.560777
+belgaum-iWOmPtgn,Goaves,15.840947,74.509922
+belgaum-iXPcbERR,Khadarawadi Bus Stop No 1,15.810325,74.47748
+belgaum-iZkHPOhK,Maratha Mandir,15.843825,74.507764
+belgaum-iaGMfaUC,Rani Channamma Circle Or Rex,15.866709,74.509959
+belgaum-inPKzJum,SBI Bank Stop,15.892425,74.549052
+belgaum-jEcllMRe,Samarth Nagar,15.849197,74.521591
+belgaum-jSEHYfOz,Samarth Nagar,15.849186,74.521494
+belgaum-jhCnAmEx,Rani Chennamma Circle,15.867687,74.51157
+belgaum-jjeWBBLv,B K Kangrali 1 Stop,15.907382,74.518338
+belgaum-jrNUlONu,Udaya School,15.888762,74.54531
+belgaum-kJkuAnbQ,Vidya Nagar,15.881314,74.485503
+belgaum-kcLvBugd,Gandhi Nagara,15.861904,74.530481
+belgaum-kjtxMJts,Goundwad,15.909519,74.520706
+belgaum-kxHxQIFL,Shahu Nagar Main Stop,15.891921,74.511199
+belgaum-lJRKUBao,Indal Factory,15.903346,74.523492
+belgaum-lTOTwusI,Shahu Nagar Last Stop,15.894953,74.51072
+belgaum-lYTmufAL,Maratha Mandir,15.843537,74.507805
+belgaum-lZTuMWrJ,Nath Pai Circle,15.839684,74.516743
+belgaum-ldEzgiIk,Karnataka Bank,15.872087,74.530032
+belgaum-ljEmYIMx,Goaves,15.8407,74.509645
+belgaum-lpjQAKhZ,GPC Last Stop,15.831666,74.483238
+belgaum-lrxKosix,Khadarawadi Bus Stop No 1,15.810288,74.477526
+belgaum-mHDXSLHQ,State Bank Colony,15.826635,74.494192
+belgaum-mIBSwwFm,CBT,15.862275,74.52114
+belgaum-mlvvqQmM,Karnataka Bank,15.872085,74.529998
+belgaum-mxqKCsFO,Kotekere Killa,15.862602,74.523301
+belgaum-nEcrXYDz,Old Naka,15.83727,74.528512
+belgaum-nXSQbzQE,Supriya Hotel,15.870608,74.530632
+belgaum-nZSCUTFI,Kudchi Bus Stop No 2,15.857472,74.56358
+belgaum-necJONSt,Azam Nagar Last Stop,15.885476,74.512033
+belgaum-ngnEhkLv,Govermment ITI,15.811339,74.492071
+belgaum-nqAQWHTj,SBI Bank Stop,15.892439,74.549149
+belgaum-ntJuQNmx,Goaves,15.842269,74.508572
+belgaum-oYFreCYH,Shivtirth Apartment,15.871993,74.532767
+belgaum-oruPrwCC,SBI Bank,15.826516,74.489387
+belgaum-oyotqdJE,Vaibhav Nagar Cross,15.897093,74.52361
+belgaum-pCUjUlHO,Fish Market,15.853732,74.506454
+belgaum-puYGbZCs,Sahyadri Nagar 1 Stop,15.881366,74.483842
+belgaum-pwnyUZja,Bemco,15.818432,74.492561
+belgaum-qJktPuLE,Dairy,15.876569,74.538294
+belgaum-qQfAwxkc,J P Foundry,15.829267,74.486539
+belgaum-qeJEqTYz,Kaveri Nagar,15.828398,74.480693
+belgaum-qtpMXIDR,Ramteerth Nagar,15.882651,74.544261
+belgaum-rfXqDbNH,Kanakadas Circle,15.869844,74.529155
+belgaum-rupKdFmT,Sonar Galli,15.833759,74.519852
+belgaum-ryRhdSCf,Mahaveer Nagar,15.810484,74.484962
+belgaum-sUKlVqCS,Utsav Hotel,15.823686,74.497046
+belgaum-sXqvZBbG,P and T Quarters,15.874894,74.531867
+belgaum-sbWdCMgW,GPC Stop No 1,15.828796,74.483797
+belgaum-sgzHCHME,Kata,15.900321,74.523532
+belgaum-shuIUjrs,Kotekere Killa,15.862498,74.523396
+belgaum-sqAwIaoZ,Sahyadri Nagar 3 Stop,15.883938,74.481807
+belgaum-sqRClKBi,Chennamma Nagar 2nd Stage,15.828359,74.487939
+belgaum-szRNdzTc,Manick Bag,15.851144,74.521226
+belgaum-tFbXVWxL,Alarwad,15.834729,74.568112
+belgaum-tepfZEUs,Harsha Hotel,15.887466,74.541966
+belgaum-tmIKjOtm,Goundwad,15.909514,74.520661
+belgaum-tpHpMqBj,JNMC,15.882796,74.518218
+belgaum-uENMJfhJ,Shree Nagar Vantamuri,15.88353,74.527952
+belgaum-uQGSoxYV,Shahu Nagar Last Stop,15.894924,74.510689
+belgaum-ueJzIXED,KEB,15.893959,74.548955
+belgaum-usJPkDDe,Yamanapur,15.909485,74.523734
+belgaum-vKXSlDoY,Shahu Nagar,15.890161,74.511587
+belgaum-vWCcvdhF,RCN 1st Stage,15.826152,74.492311
+belgaum-vmVnzUtE,B K Kangrali 3 Stop,15.906648,74.515145
+belgaum-wSVsqfST,Bharatesh College,15.856102,74.52011
+belgaum-wbPTarln,Nehru Nagar,15.879952,74.512479
+belgaum-wdEpQqrj,Kata,15.900289,74.5235
+belgaum-wihjApFR,College Road,15.863615,74.507777
+belgaum-xGUFZLkV,Khadarwadi Cross,15.810781,74.48861
+belgaum-xMSqjHfl,Ramteerth Nagar Last Stop,15.898921,74.54787
+belgaum-xldtleMt,Shivalaya,15.886121,74.541743
+belgaum-xsLUnpPx,Civil Hospital,15.870539,74.511798
+belgaum-yOMYRSAc,Double Road,15.887414,74.54971
+belgaum-ySLtFYDy,Utsav Hotel,15.823069,74.49644
+belgaum-yXmerzAh,Govermment ITI,15.811395,74.492052
+belgaum-yYWIPyJW,Sarathi Nagar,15.885867,74.483511
+belgaum-yZjvJNLo,Harsha Hotel,15.887456,74.542099
+belgaum-ymmvzWec,Mazgaon Cross,15.813709,74.490148
+belgaum-yqgtptvy,T B ward,15.87424,74.512659
+belgaum-ytMYIGpL,SBI Bank,15.826739,74.488994
+belgaum-zAbptuAH,Shree Nagar Masjid,15.88321,74.525831
+belgaum-zHrdlRvm,Shivtirth Apartment,15.872189,74.533292
+belgaum-zUPmMmyl,Mahaveer Nagar,15.810423,74.493616
+belgaum-zlghrqRQ,DSC,15.858668,74.507308
+belgaum-zushjGmv,KEB,15.893979,74.549068
