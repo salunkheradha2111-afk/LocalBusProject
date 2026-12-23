@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bus Search Results - LocalBus</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <style>
+        .results-container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .results-heading {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .journey-box {
+            background: #eaf5ff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .bus-card {
+            background: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .bus-number {
+            display: inline-block;
+            background: #0878c9;
+            color: white;
+            padding: 9px 18px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .bus-card h3 {
+            color: #173b5e;
+            margin-top: 18px;
+        }
+
+        .journey-details {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 15px;
+            background: #f4f8fc;
+            padding: 18px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .detail {
+            text-align: center;
+            min-width: 120px;
+        }
+
+        .detail strong {
+            display: block;
+            color: #0878c9;
+            font-size: 19px;
+            margin-top: 6px;
+        }
+
+        .route-stops {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .stop {
+            background: #eaf5ff;
+            color: #075b91;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .start-stop {
+            background: #d9f5e5;
+            color: #08783c;
+        }
+
+        .end-stop {
+            background: #ffe4e4;
+            color: #b42318;
+        }
+
+        .arrow {
+            color: #0878c9;
+            font-weight: bold;
+        }
+
+        #route-map {
+            width: 100%;
+            height: 420px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .map-heading {
+            margin-top: 35px;
+            text-align: center;
+        }
+
+        .no-results {
+            text-align: center;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+        }
+
+        .search-again {
+            display: inline-block;
+            background: #0878c9;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .results-container {
+                padding: 15px;
+            }
+
+            .journey-details {
+                flex-direction: column;
+            }
+
+            #route-map {
+                height: 320px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🚌 LocalBus</div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/#search">Find Bus</a>
+            <a href="/#about">About</a>
+        </nav>
+    </header>
+
+    <section class="search-section">
+
+        <div class="results-container">
+
+            <div class="results-heading">
+                <h2>🚌 Bus Search Results</h2>
+                <p>Find the best bus journey for your destination.</p>
+            </div>
+
+            <div class="journey-box">
+                <h3>📍 Your Journey</h3>
+
+                <p>
+                    <strong>{{ source }}</strong>
+                    &nbsp; → &nbsp;
+                    <strong>{{ destination }}</strong>
+                </p>
+            </div>
+
+            {% if results %}
+
+                <h3>Available Buses: {{ results|length }}</h3>
+
+                {% for bus in results %}
+
+                    <div class="bus-card">
+
+                        <span class="bus-number">
+                            Bus No: {{ bus.number }}
+                        </span>
+
+                        <h3>🚌 {{ bus.name }}</h3>
+
+                        <div class="journey-details">
+
+                            <div class="detail">
+                                Departure
+                                <strong>{{ bus.time }}</strong>
+                            </div>
+
+                            <div class="detail">
+                                Arrival
+                                <strong>{{ bus.arrival }}</strong>
+                            </div>
+
+                            <div class="detail">
+                                Travel Time
+                                <strong>{{ bus.duration }} min</strong>
+                            </div>
+
+                            <div class="detail">
+                                Distance
+                                <strong>{{ bus.distance }} km</strong>
+                            </div>
+
+                        </div>
+
+                        <h4>🚏 Complete Bus Route</h4>
+
+                        <div class="route-stops">
+
+                            {% for stop in bus.route %}
+
+                                {% if loop.first %}
+                                    <span class="stop start-stop">
+                                        🟢 {{ stop }}
+                                    </span>
+
+                                {% elif loop.last %}
+                                    <span class="stop end-stop">
+                                        🔴 {{ stop }}
+                                    </span>
+
+                                {% else %}
+                                    <span class="stop">
+                                        {{ stop }}
+                                    </span>
+                                {% endif %}
+
+                                {% if not loop.last %}
+                                    <span class="arrow">→</span>
+                                {% endif %}
+
+                            {% endfor %}
+
+                        </div>
+
+                    </div>
+
+                {% endfor %}
+
+                <h2 class="map-heading">🗺️ Bus Route Map</h2>
+
+                <p style="text-align:center;">
+                    View the route and bus stops on the map.
+                </p>
+
+                <div id="route-map"></div>
+
+            {% else %}
+
+                <div class="no-results">
+                    <h2>😔 No Buses Found!</h2>
+
+                    <p>
+                        No direct bus was found between these stops.
+                        Please try another location.
+                    </p>
+                </div>
+
+            {% endif %}
+
+            <div style="text-align:center;">
+                <a href="/" class="search-again">
+                    ← Search Another Bus
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 LocalBus Transportation System</p>
+        <p>Smart Travel. Easy Journey.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    {% if results %}
+
+    <script>
+
+        // Get first matching bus route
+        var routeStops = {{ results[0].route | tojson }};
+
+        // Get coordinates from Python
+        var coordinates = {{ stop_coordinates | tojson }};
+
+        // Create map
+        var map = L.map('route-map');
+
+        // Load OpenStreetMap
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        var points = [];
+
+        // Add bus stop markers
+        routeStops.forEach(function(stop) {
+
+            if (coordinates[stop]) {
+
+                var point = coordinates[stop];
+
+                points.push(point);
+
+                L.marker(point)
+                    .addTo(map)
+                    .bindPopup('<b>' + stop + '</b>');
+            }
+
+        });
+
+        // Draw route line
+        if (points.length > 0) {
+
+            var routeLine = L.polyline(points, {
+                color: '#0878c9',
+                weight: 5
+            }).addTo(map);
+
+            map.fitBounds(routeLine.getBounds(), {
+                padding: [30, 30]
+            });
+
+        } else {
+
+            map.setView([15.8521, 74.5045], 14);
+
+        }
+
+    </script>
+
+    {% endif %}
+
+</body>
+</html>
+
+
