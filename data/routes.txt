@@ -1,0 +1,34 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
+belgaum-AYuzFLXq,NWKRTC,3B,Majagaon to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-BsFsaoQK,NWKRTC,11B,CBT to Devraj Urs Colony,Chalo Belagavi; direction UP,3
+belgaum-DKvuyziZ,NWKRTC,11A,Devraj Urs Colony to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-FWnVwcPt,NWKRTC,9A,Ramteerth Nagar Last Stop to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-GmDiELVD,NWKRTC,4A,GPC Last Stop to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-MQYUrsxr,NWKRTC,4E,Jaitanmal to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-MSrbTotY,NWKRTC,7D Via APMC Road,CBT to CBT,Chalo Belagavi; direction UP,3
+belgaum-MeDKBdYI,NWKRTC,1A,CBT to Angol,Chalo Belagavi; direction UP,3
+belgaum-MfLWdBBx,NWKRTC,10A,Kanbargi to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-PzGmlehT,NWKRTC,4A,CBT to GPC Last Stop,Chalo Belagavi; direction UP,3
+belgaum-QrYiSrtf,NWKRTC,5D,CBT to Kakati,Chalo Belagavi; direction UP,3
+belgaum-REtsgtpI,NWKRTC,10A,CBT to Kanbargi,Chalo Belagavi; direction UP,3
+belgaum-YiDQAEtc,NWKRTC,2A,CBT to Vadagav,Chalo Belagavi; direction UP,3
+belgaum-YttuYLMD,NWKRTC,1A,Angol to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-ZMcOyvXL,NWKRTC,12A,Alarwad to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-aGgPSQzC,NWKRTC,4B,CBT to Kaveri Nagar,Chalo Belagavi; direction UP,3
+belgaum-aopNybdi,NWKRTC,8A,Vantamuri to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-blhqXvkE,NWKRTC,3B,CBT to Majagaon,Chalo Belagavi; direction UP,3
+belgaum-dlSdwNjQ,NWKRTC,7A,Shahu Nagar Last Stop to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-eKHoyJHH,NWKRTC,4E,CBT to Jaitanmal,Chalo Belagavi; direction UP,3
+belgaum-fFsKlVtY,NWKRTC,3C,Khadarawadi to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-ftGHGMbS,NWKRTC,9B,CBT to KHB,Chalo Belagavi; direction UP,3
+belgaum-jRnNteup,NWKRTC,6A,Sahyadri Nagar Last Stop to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-lWlPHWuT,NWKRTC,7A,CBT to Shahu Nagar Last Stop,Chalo Belagavi; direction UP,3
+belgaum-nPxeICjm,NWKRTC,4B,Kaveri Nagar to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-nYHpoXXN,NWKRTC,7D Via KLE,CBT to CBT,Chalo Belagavi; direction UP,3
+belgaum-nmOzpsXl,NWKRTC,9B,KHB to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-oSVWZCsl,NWKRTC,3C,CBT to Khadarawadi,Chalo Belagavi; direction UP,3
+belgaum-oizVWxNj,NWKRTC,9A,CBT to Ramteerth Nagar Last Stop,Chalo Belagavi; direction UP,3
+belgaum-pMEPlWbf,NWKRTC,12A,CBT to Alarwad,Chalo Belagavi; direction UP,3
+belgaum-qhcFaRry,NWKRTC,6A Via Police Colony,Sahyadri Nagar Last Stop to CBT,Chalo Belagavi; direction DOWN,3
+belgaum-sjlAanQm,NWKRTC,6A Via Police Colony,CBT to Sahyadri Nagar Last Stop,Chalo Belagavi; direction UP,3
+belgaum-xpvRstKy,NWKRTC,2A,Vadagav to CBT,Chalo Belagavi; direction DOWN,3

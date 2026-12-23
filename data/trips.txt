@@ -1,0 +1,332 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,shape_id
+belgaum-AYuzFLXq,WK,belgaum-AYuzFLXq-36900,CBT,1,map-belgaum-AYuzFLXq
+belgaum-AYuzFLXq,WK,belgaum-AYuzFLXq-42900,CBT,1,map-belgaum-AYuzFLXq
+belgaum-AYuzFLXq,WK,belgaum-AYuzFLXq-48900,CBT,1,map-belgaum-AYuzFLXq
+belgaum-AYuzFLXq,WK,belgaum-AYuzFLXq-55800,CBT,1,map-belgaum-AYuzFLXq
+belgaum-AYuzFLXq,WK,belgaum-AYuzFLXq-61800,CBT,1,map-belgaum-AYuzFLXq
+belgaum-AYuzFLXq,WK,belgaum-AYuzFLXq-67800,CBT,1,map-belgaum-AYuzFLXq
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-30600,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-33900,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-37200,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-40500,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-43800,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-47100,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-51600,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-54900,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-BsFsaoQK,WK,belgaum-BsFsaoQK-58200,Devraj Urs Colony,0,map-belgaum-BsFsaoQK
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-32100,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-35400,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-38700,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-42000,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-45300,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-48600,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-53100,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-56400,CBT,1,map-belgaum-DKvuyziZ
+belgaum-DKvuyziZ,WK,belgaum-DKvuyziZ-59700,CBT,1,map-belgaum-DKvuyziZ
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-27600,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-31200,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-32100,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-35700,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-40200,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-41700,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-44700,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-46200,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-49200,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-50700,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-53700,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-55200,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-58200,CBT,1,map-belgaum-FWnVwcPt
+belgaum-FWnVwcPt,WK,belgaum-FWnVwcPt-59700,CBT,1,map-belgaum-FWnVwcPt
+belgaum-GmDiELVD,WK,belgaum-GmDiELVD-29400,CBT,1,map-belgaum-GmDiELVD
+belgaum-GmDiELVD,WK,belgaum-GmDiELVD-35100,CBT,1,map-belgaum-GmDiELVD
+belgaum-GmDiELVD,WK,belgaum-GmDiELVD-40500,CBT,1,map-belgaum-GmDiELVD
+belgaum-GmDiELVD,WK,belgaum-GmDiELVD-46800,CBT,1,map-belgaum-GmDiELVD
+belgaum-GmDiELVD,WK,belgaum-GmDiELVD-53100,CBT,1,map-belgaum-GmDiELVD
+belgaum-GmDiELVD,WK,belgaum-GmDiELVD-59400,CBT,1,map-belgaum-GmDiELVD
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-28200,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-32700,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-36900,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-42000,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-46500,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-52500,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-56700,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-60900,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MQYUrsxr,WK,belgaum-MQYUrsxr-65400,CBT,1,map-belgaum-MQYUrsxr
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-25200,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-30000,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-30600,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-34800,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-35400,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-37800,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-39600,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-40200,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-42600,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-44400,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-45000,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-47400,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-49200,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-49800,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-52200,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-54000,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-54600,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-57000,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-59400,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-61800,CBT,0,map-belgaum-MSrbTotY
+belgaum-MSrbTotY,WK,belgaum-MSrbTotY-66600,CBT,0,map-belgaum-MSrbTotY
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-21638,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-25238,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-26738,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-30338,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-31838,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-32438,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-35438,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-36038,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-37538,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-39638,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-41138,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-42038,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-42638,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-44738,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-45638,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-46238,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-47138,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-49838,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-50738,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-52238,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-54938,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-55838,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-57938,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-60038,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-61538,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-63038,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-65138,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-66638,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MeDKBdYI,WK,belgaum-MeDKBdYI-70238,Angol,0,map-belgaum-MeDKBdYI
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-23100,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-25200,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-28800,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-31800,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-34800,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-37200,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-39600,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-42000,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-44400,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-47100,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-50700,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-53100,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-55500,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-57900,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-60900,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-63300,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-65700,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-68700,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-71700,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-74100,CBT,1,map-belgaum-MfLWdBBx
+belgaum-MfLWdBBx,WK,belgaum-MfLWdBBx-77100,CBT,1,map-belgaum-MfLWdBBx
+belgaum-PzGmlehT,WK,belgaum-PzGmlehT-27000,GPC Last Stop,0,map-belgaum-PzGmlehT
+belgaum-PzGmlehT,WK,belgaum-PzGmlehT-32400,GPC Last Stop,0,map-belgaum-PzGmlehT
+belgaum-PzGmlehT,WK,belgaum-PzGmlehT-37800,GPC Last Stop,0,map-belgaum-PzGmlehT
+belgaum-PzGmlehT,WK,belgaum-PzGmlehT-44100,GPC Last Stop,0,map-belgaum-PzGmlehT
+belgaum-PzGmlehT,WK,belgaum-PzGmlehT-50400,GPC Last Stop,0,map-belgaum-PzGmlehT
+belgaum-PzGmlehT,WK,belgaum-PzGmlehT-56700,GPC Last Stop,0,map-belgaum-PzGmlehT
+belgaum-QrYiSrtf,WK,belgaum-QrYiSrtf-65700,Kakati,0,map-belgaum-QrYiSrtf
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-21900,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-24000,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-27600,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-30600,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-33600,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-36000,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-38400,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-40800,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-43200,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-45900,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-49500,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-51900,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-54300,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-56700,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-59700,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-62100,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-64500,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-67500,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-70500,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-72900,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-REtsgtpI,WK,belgaum-REtsgtpI-75900,Kanbargi,0,map-belgaum-REtsgtpI
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-22500,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-26100,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-27600,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-31200,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-32700,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-33300,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-36300,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-36900,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-37800,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-40500,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-41400,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-42900,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-43500,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-45600,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-46500,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-47100,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-48000,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-48600,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-50700,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-51600,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-52200,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-53100,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-53700,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-55800,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-56700,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-57300,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-58800,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-60900,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-62400,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-63900,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-66000,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-67500,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YiDQAEtc,WK,belgaum-YiDQAEtc-71100,Vadagav,0,map-belgaum-YiDQAEtc
+belgaum-YttuYLMD,WK,belgaum-YttuYLMD-24786,CBT,1,map-belgaum-YttuYLMD
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-31200,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-35700,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-40200,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-44700,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-50100,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-54600,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-59100,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-ZMcOyvXL,WK,belgaum-ZMcOyvXL-63600,CBT,1,map-belgaum-ZMcOyvXL
+belgaum-aGgPSQzC,WK,belgaum-aGgPSQzC-34200,Kaveri Nagar,0,map-belgaum-aGgPSQzC
+belgaum-aGgPSQzC,WK,belgaum-aGgPSQzC-39600,Kaveri Nagar,0,map-belgaum-aGgPSQzC
+belgaum-aGgPSQzC,WK,belgaum-aGgPSQzC-45900,Kaveri Nagar,0,map-belgaum-aGgPSQzC
+belgaum-aGgPSQzC,WK,belgaum-aGgPSQzC-54000,Kaveri Nagar,0,map-belgaum-aGgPSQzC
+belgaum-aGgPSQzC,WK,belgaum-aGgPSQzC-59400,Kaveri Nagar,0,map-belgaum-aGgPSQzC
+belgaum-aGgPSQzC,WK,belgaum-aGgPSQzC-64800,Kaveri Nagar,0,map-belgaum-aGgPSQzC
+belgaum-aopNybdi,WK,belgaum-aopNybdi-24000,CBT,1,map-belgaum-aopNybdi
+belgaum-aopNybdi,WK,belgaum-aopNybdi-81000,CBT,1,map-belgaum-aopNybdi
+belgaum-blhqXvkE,WK,belgaum-blhqXvkE-34200,Majagaon,0,map-belgaum-blhqXvkE
+belgaum-blhqXvkE,WK,belgaum-blhqXvkE-39900,Majagaon,0,map-belgaum-blhqXvkE
+belgaum-blhqXvkE,WK,belgaum-blhqXvkE-45900,Majagaon,0,map-belgaum-blhqXvkE
+belgaum-blhqXvkE,WK,belgaum-blhqXvkE-52800,Majagaon,0,map-belgaum-blhqXvkE
+belgaum-blhqXvkE,WK,belgaum-blhqXvkE-58800,Majagaon,0,map-belgaum-blhqXvkE
+belgaum-blhqXvkE,WK,belgaum-blhqXvkE-64800,Majagaon,0,map-belgaum-blhqXvkE
+belgaum-dlSdwNjQ,WK,belgaum-dlSdwNjQ-30300,CBT,1,map-belgaum-dlSdwNjQ
+belgaum-dlSdwNjQ,WK,belgaum-dlSdwNjQ-51600,CBT,1,map-belgaum-dlSdwNjQ
+belgaum-dlSdwNjQ,WK,belgaum-dlSdwNjQ-74100,CBT,1,map-belgaum-dlSdwNjQ
+belgaum-dlSdwNjQ,WK,belgaum-dlSdwNjQ-76800,CBT,1,map-belgaum-dlSdwNjQ
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-26100,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-30600,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-34800,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-39900,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-44400,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-50400,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-54600,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-58800,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-eKHoyJHH,WK,belgaum-eKHoyJHH-63300,Jaitanmal,0,map-belgaum-eKHoyJHH
+belgaum-fFsKlVtY,WK,belgaum-fFsKlVtY-33600,CBT,1,map-belgaum-fFsKlVtY
+belgaum-fFsKlVtY,WK,belgaum-fFsKlVtY-38100,CBT,1,map-belgaum-fFsKlVtY
+belgaum-fFsKlVtY,WK,belgaum-fFsKlVtY-44400,CBT,1,map-belgaum-fFsKlVtY
+belgaum-fFsKlVtY,WK,belgaum-fFsKlVtY-51900,CBT,1,map-belgaum-fFsKlVtY
+belgaum-fFsKlVtY,WK,belgaum-fFsKlVtY-58200,CBT,1,map-belgaum-fFsKlVtY
+belgaum-fFsKlVtY,WK,belgaum-fFsKlVtY-64200,CBT,1,map-belgaum-fFsKlVtY
+belgaum-ftGHGMbS,WK,belgaum-ftGHGMbS-34200,KHB,0,map-belgaum-ftGHGMbS
+belgaum-ftGHGMbS,WK,belgaum-ftGHGMbS-60300,KHB,0,map-belgaum-ftGHGMbS
+belgaum-jRnNteup,WK,belgaum-jRnNteup-45350,CBT,1,map-belgaum-jRnNteup
+belgaum-jRnNteup,WK,belgaum-jRnNteup-55850,CBT,1,map-belgaum-jRnNteup
+belgaum-jRnNteup,WK,belgaum-jRnNteup-69050,CBT,1,map-belgaum-jRnNteup
+belgaum-lWlPHWuT,WK,belgaum-lWlPHWuT-29100,Shahu Nagar Last Stop,0,map-belgaum-lWlPHWuT
+belgaum-lWlPHWuT,WK,belgaum-lWlPHWuT-50400,Shahu Nagar Last Stop,0,map-belgaum-lWlPHWuT
+belgaum-lWlPHWuT,WK,belgaum-lWlPHWuT-72900,Shahu Nagar Last Stop,0,map-belgaum-lWlPHWuT
+belgaum-lWlPHWuT,WK,belgaum-lWlPHWuT-75600,Shahu Nagar Last Stop,0,map-belgaum-lWlPHWuT
+belgaum-nPxeICjm,WK,belgaum-nPxeICjm-36900,CBT,1,map-belgaum-nPxeICjm
+belgaum-nPxeICjm,WK,belgaum-nPxeICjm-42300,CBT,1,map-belgaum-nPxeICjm
+belgaum-nPxeICjm,WK,belgaum-nPxeICjm-50400,CBT,1,map-belgaum-nPxeICjm
+belgaum-nPxeICjm,WK,belgaum-nPxeICjm-56700,CBT,1,map-belgaum-nPxeICjm
+belgaum-nPxeICjm,WK,belgaum-nPxeICjm-62100,CBT,1,map-belgaum-nPxeICjm
+belgaum-nPxeICjm,WK,belgaum-nPxeICjm-64800,CBT,1,map-belgaum-nPxeICjm
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-27000,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-31800,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-32400,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-36600,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-37200,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-39600,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-41400,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-42000,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-44400,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-46200,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-46800,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-49200,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-51000,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-51600,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-54000,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-55800,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-56400,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-58800,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-61200,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-63600,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nYHpoXXN,WK,belgaum-nYHpoXXN-68400,CBT,0,map-belgaum-nYHpoXXN
+belgaum-nmOzpsXl,WK,belgaum-nmOzpsXl-36900,CBT,1,map-belgaum-nmOzpsXl
+belgaum-nmOzpsXl,WK,belgaum-nmOzpsXl-63000,CBT,1,map-belgaum-nmOzpsXl
+belgaum-oSVWZCsl,WK,belgaum-oSVWZCsl-30600,Khadarawadi,0,map-belgaum-oSVWZCsl
+belgaum-oSVWZCsl,WK,belgaum-oSVWZCsl-36000,Khadarawadi,0,map-belgaum-oSVWZCsl
+belgaum-oSVWZCsl,WK,belgaum-oSVWZCsl-41400,Khadarawadi,0,map-belgaum-oSVWZCsl
+belgaum-oSVWZCsl,WK,belgaum-oSVWZCsl-47700,Khadarawadi,0,map-belgaum-oSVWZCsl
+belgaum-oSVWZCsl,WK,belgaum-oSVWZCsl-55200,Khadarawadi,0,map-belgaum-oSVWZCsl
+belgaum-oSVWZCsl,WK,belgaum-oSVWZCsl-61200,Khadarawadi,0,map-belgaum-oSVWZCsl
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-25200,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-28800,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-33300,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-37800,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-39300,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-42300,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-43800,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-46800,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-48300,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-51300,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-52800,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-55800,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-oizVWxNj,WK,belgaum-oizVWxNj-57300,Ramteerth Nagar Last Stop,0,map-belgaum-oizVWxNj
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-28800,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-33300,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-37800,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-42300,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-47700,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-52200,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-56700,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-pMEPlWbf,WK,belgaum-pMEPlWbf-61200,Alarwad,0,map-belgaum-pMEPlWbf
+belgaum-qhcFaRry,WK,belgaum-qhcFaRry-33650,CBT,1,map-belgaum-qhcFaRry
+belgaum-qhcFaRry,WK,belgaum-qhcFaRry-40550,CBT,1,map-belgaum-qhcFaRry
+belgaum-qhcFaRry,WK,belgaum-qhcFaRry-46850,CBT,1,map-belgaum-qhcFaRry
+belgaum-qhcFaRry,WK,belgaum-qhcFaRry-53750,CBT,1,map-belgaum-qhcFaRry
+belgaum-qhcFaRry,WK,belgaum-qhcFaRry-60050,CBT,1,map-belgaum-qhcFaRry
+belgaum-qhcFaRry,WK,belgaum-qhcFaRry-65150,CBT,1,map-belgaum-qhcFaRry
+belgaum-sjlAanQm,WK,belgaum-sjlAanQm-31775,Sahyadri Nagar Last Stop,0,map-belgaum-sjlAanQm
+belgaum-sjlAanQm,WK,belgaum-sjlAanQm-38675,Sahyadri Nagar Last Stop,0,map-belgaum-sjlAanQm
+belgaum-sjlAanQm,WK,belgaum-sjlAanQm-44975,Sahyadri Nagar Last Stop,0,map-belgaum-sjlAanQm
+belgaum-sjlAanQm,WK,belgaum-sjlAanQm-50975,Sahyadri Nagar Last Stop,0,map-belgaum-sjlAanQm
+belgaum-sjlAanQm,WK,belgaum-sjlAanQm-57875,Sahyadri Nagar Last Stop,0,map-belgaum-sjlAanQm
+belgaum-sjlAanQm,WK,belgaum-sjlAanQm-64175,Sahyadri Nagar Last Stop,0,map-belgaum-sjlAanQm
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-25200,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-28800,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-30300,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-33900,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-35400,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-36000,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-39000,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-39600,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-41100,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-43200,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-44700,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-45600,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-48300,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-49200,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-50700,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-53400,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-54300,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-55800,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-58500,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-59400,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-61500,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-63600,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-65100,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-66600,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-68700,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-70200,CBT,1,map-belgaum-xpvRstKy
+belgaum-xpvRstKy,WK,belgaum-xpvRstKy-73800,CBT,1,map-belgaum-xpvRstKy
