@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Bus Transportation System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🚌 LocalBus</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#search">Find Bus</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Journey, Our Responsibility.</h1>
+            <p>
+                Find local buses, explore routes and travel easily
+                with our Local Bus Transportation and Route
+                Assistance System.
+            </p>
+            <a href="#search" class="main-btn">Find Your Bus</a>
+        </div>
+    </section>
+
+    <section class="search-section" id="search">
+        <h2>Find Your Bus Route</h2>
+        <p>Select your starting point and destination.</p>
+
+        <form action="/search" method="POST">
+
+            <select name="source" required>
+                <option value="">Select Starting Point</option>
+
+                {% for stop in stop_names %}
+                    <option value="{{ stop }}">{{ stop }}</option>
+                {% endfor %}
+
+            </select>
+
+            <select name="destination" required>
+                <option value="">Select Destination</option>
+
+                {% for stop in stop_names %}
+                    <option value="{{ stop }}">{{ stop }}</option>
+                {% endfor %}
+
+            </select>
+
+            <button type="submit">Search Bus</button>
+
+        </form>
+    </section>
+
+    <section class="map-section" id="map">
+        <h2>Explore Belagavi Bus Locations</h2>
+        <p>Find important bus stations in Belagavi.</p>
+        <div id="map-container"></div>
+    </section>
+
+    <section class="features" id="features">
+        <h2>Our Features</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>🚌 Bus Information</h3>
+                <p>Find bus numbers and available bus routes.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📍 Route Assistance</h3>
+                <p>Get information about routes and destinations.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🚏 Nearby Bus Stops</h3>
+                <p>Discover bus stops near your location.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⏰ Bus Timings</h3>
+                <p>Check available bus timings and schedules.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Our Project</h2>
+        <p>
+            The Local Bus Transportation and Route Assistance
+            System helps users find local bus information,
+            routes, bus stops and travel options through
+            a simple and user-friendly website.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 LocalBus Transportation System</p>
+        <p>Smart Travel. Easy Journey.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+        // Create map centered on Belagavi
+        var map = L.map('map-container', {
+            dragging: false,
+            scrollWheelZoom: false,
+            doubleClickZoom: false,
+            touchZoom: false,
+            boxZoom: false,
+            keyboard: false,
+            zoomControl: false
+        }).setView([15.8521, 74.5045], 14);
+
+        // Load OpenStreetMap
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        // CBT Bus Stand
+        L.marker([15.862275, 74.521140])
+            .addTo(map)
+            .bindPopup('<b>CBT</b><br>Belagavi Bus Terminal');
+
+        // Railway Station
+        L.marker([15.848655, 74.507033])
+            .addTo(map)
+            .bindPopup('<b>Railway Station</b><br>Belagavi');
+
+    </script>
+
+</body>
+</html>
